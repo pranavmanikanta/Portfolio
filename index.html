@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polina Pranav Manikanta's Portfolio</title>
+    <link rel="stylesheet" href="p1.css" type="text/css" media="all" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.2/vanilla-tilt.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <div class="custom-cursor"></div>
+    <div class="wrapper">
+        <nav aria-label="Main navigation">
+            <div class="logo">PPM</div>
+            <ul class="nav-links">
+                <li><a href="#home" aria-label="Home section">Home</a></li>
+                <li><a href="#about" aria-label="About section">About</a></li>
+                <li><a href="#projects" aria-label="Projects section">Projects</a></li>
+                <li><a href="#skills" aria-label="Skills section">Skills</a></li>
+                <li><a href="#certificates" aria-label="Certificates section">Certificates</a></li>
+                <li><a href="#contact" aria-label="Contact section">Contact</a></li>
+            </ul>
+            <div class="hamburger" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+
+        <header id="home">
+            <div id="three-canvas"></div>
+            <div class="overlay">
+                <div class="inner-header">
+                    <h1 class="main-heading">Polina Pranav Manikanta</h1>
+                    <p class="sub-heading" id="typed-text"></p>
+                    <div class="button-container">
+                        <a href="#projects" class="btn" aria-label="Explore my projects">Explore My Work</a>
+                        <a href="polinapranav.pdf" class="btn btn-resume" download aria-label="Download resume">Download Resume</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section id="about" class="content-section" data-aos="fade-up">
+            <h2>About Me</h2>
+            <div class="content">
+                <div class="text">
+                    <p id="about-text">I'm Polina Pranav Manikanta, a passionate web developer with expertise in creating dynamic, responsive websites using React, JavaScript, Python, Java, and Flask. As a published IEEE researcher, I have contributed to sustainable technology solutions, including a paper on tree enumeration. With 5 months of professional internship experience at Risk Guard Solution, I honed my skills in full-stack development, focusing on user-centric applications. Currently, I'm pursuing a B.Tech in Computer Science and Engineering at BV Raju Institute of Technology, Hyderabad. My interests span web development, machine learning, and AI-driven solutions for real-world problems.</p>
+                    <br>
+                    <br>
+                    <br>
+                    <a href="#projects" class="btn" aria-label="View my projects">View My Projects</a>
+                </div>
+                <div class="image">
+                    <img loading="lazy" src="mypic22.jpg" alt="Polina Pranav Manikanta" data-tilt>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="content-section" data-aos="fade-up">
+            <h2>Projects</h2>
+            <div class="grid">
+                <div class="grid-item" data-tilt data-aos="zoom-in">
+                    <img loading="lazy" src="https://tse1.mm.bing.net/th/id/OIP.zbjRhyNwRGE7JWoRcgpoVAHaEK?r=0&w=620&h=348&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Weather Forecasting App">
+                    <h3>Weather Forecasting Web App</h3>
+                    <p>Developed a dynamic web application using Flask and OpenWeatherMap API for real-time weather data. Implemented responsive design for seamless mobile and desktop accessibility.</p>
+                    <a href="#" class="project-btn" aria-label="View Weather Forecasting project">View Project</a>
+                </div>
+                <div class="grid-item" data-tilt data-aos="zoom-in" data-aos-delay="100">
+                    <img loading="lazy" src="https://social-innovation.hitachi/-/media/project/hitachi/sib/en-in/knowledge-hub/hitachi-voice/saving-woods/images/HV-04B.gif" alt="Tree Enumeration System">
+                    <h3>Tree Enumeration & Detection System</h3>
+                    <p>Built a YOLOv8-based system for automated tree detection, published in IEEE: "Sustainable Solutions: Enhancing Tree Enumeration for Informed Land Use Decisions" (2024).</p>
+                    <a href="#" class="project-btn" aria-label="View Tree Enumeration paper">View Paper</a>
+                </div>
+                <div class="grid-item" data-tilt data-aos="zoom-in" data-aos-delay="200">
+                    <img loading="lazy" src="https://th.bing.com/th/id/OIG1.Hifj6Kdla_boN4XeNMAP?r=0&w=1024&h=1024&rs=1&pid=ImgDetMain&o=7&rm=3" alt="AgriConnect Application">
+                    <h3>AgriConnect Application</h3>
+                    <p>Created an agriculture platform with real-time weather integration, multilingual support, and dashboards for admins, customers, and consumers to streamline the supply chain.</p>
+                    <a href="#" class="project-btn" aria-label="View AgriConnect project">View Project</a>
+                </div>
+                <div class="grid-item" data-tilt data-aos="zoom-in" data-aos-delay="300">
+                    <img loading="lazy" src="https://th.bing.com/th/id/OIG3.8229OgQ8gPsyAd1MD3TS?r=0&pid=ImgGn" alt="Rajiv Gandhi Vidyapeeth Website">
+                    <h3>Rajiv Gandhi Vidyapeeth Shiksha Sansthan Website</h3>
+                    <p>Developed a multi-campus educational website using React.js, featuring dynamic routing, admission forms, and campus-specific details for various institutions.</p>
+                    <a href="#" class="project-btn" aria-label="View Rajiv Gandhi Vidyapeeth project">View Project</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="content-section" data-aos="fade-up">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill" data-aos="fade-up" data-aos-delay="100">
+                    <h3>React</h3>
+                    <div class="progress-bar" data-progress="85"><span class="progress-label">85%</span></div>
+                </div>
+                <div class="skill" data-aos="fade-up" data-aos-delay="200">
+                    <h3>JavaScript (ES6+)</h3>
+                    <div class="progress-bar" data-progress="85"><span class="progress-label">85%</span></div>
+                </div>
+                <div class="skill" data-aos="fade-up" data-aos-delay="300">
+                    <h3>Python</h3>
+                    <div class="progress-bar" data-progress="90"><span class="progress-label">90%</span></div>
+                </div>
+                <div class="skill" data-aos="fade-up" data-aos-delay="400">
+                    <h3>Flask</h3>
+                    <div class="progress-bar" data-progress="80"><span class="progress-label">80%</span></div>
+                </div>
+                <div class="skill" data-aos="fade-up" data-aos-delay="500">
+                    <h3>Java</h3>
+                    <div class="progress-bar" data-progress="80"><span class="progress-label">80%</span></div>
+                </div>
+                <div class="skill" data-aos="fade-up" data-aos-delay="600">
+                    <h3>MySQL</h3>
+                    <div class="progress-bar" data-progress="75"><span class="progress-label">75%</span></div>
+                </div>
+                <div class="skill" data-aos="fade-up" data-aos-delay="700">
+                    <h3>HTML5/CSS3</h3>
+                    <div class="progress-bar" data-progress="90"><span class="progress-label">90%</span></div>
+                </div>
+                <div class="skill" data-aos="fade-up" data-aos-delay="800">
+                    <h3>Bootstrap/Tailwind</h3>
+                    <div class="progress-bar" data-progress="80"><span class="progress-label">80%</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certificates" class="content-section" data-aos="fade-up">
+            <h2>Certificates</h2>
+            <div class="container">
+                <div class="card" data-tilt data-aos="zoom-in">
+                    <div class="image-container">
+                        <img loading="lazy" src="tree detectiom.jpg" alt="IEEE Certificate">
+                    </div>
+                    <div class="info-container">
+                        <h3>IEEE Paper Presentation</h3>
+                        <p>Awarded for presenting "Sustainable Solutions: Enhancing Tree Enumeration for Informed Land Use Decisions" (2024).</p>
+                        <a href="tree detectiom.pdf" class="download-btn" aria-label="Download IEEE Certificate">Download</a>
+                    </div>
+                </div>
+                <div class="card" data-tilt data-aos="zoom-in" data-aos-delay="100">
+                    <div class="image-container">
+                        <img loading="lazy" src="META.jpg" alt="JavaScript Certification">
+                    </div>
+                    <div class="info-container">
+                        <h3>Meta JavaScript Certification</h3>
+                        <p>Certified in advanced JavaScript for modern web development.</p>
+                        <a href="META.pdf" class="download-btn" aria-label="Download JavaScript Certification">Download</a>
+                    </div>
+                </div>
+                <div class="card" data-tilt data-aos="zoom-in" data-aos-delay="100">
+                    <div class="image-container">
+                        <img loading="lazy" src="NASA.jpg" alt="JavaScript Certification">
+                    </div>
+                    <div class="info-container">
+                        <h3>NASA Participation </h3>
+                        <p>Participated in a NASA-sponsored event to showcase innovative solutions for space exploration.</p>
+                        <a href="#" class="download-btn" aria-label="Download Nasa Certificate">Download</a>
+                    </div>
+                </div>
+                <div class="card" data-tilt data-aos="zoom-in" data-aos-delay="200">
+                    <div class="image-container">
+                        <img loading="lazy" src="java nptel.jpg" alt="NPTEL Certificate">
+                    </div>
+                    <div class="info-container">
+                        <h3>NPTEL Java Certification</h3>
+                        <p>Completed coursework in Java programming.</p>
+                        <a href="Programming In Java (1).pdf" class="download-btn" aria-label="Download NPTEL Certificate">Download</a>
+                    </div>
+                </div>
+                <div class="card" data-tilt data-aos="zoom-in" data-aos-delay="300">
+                    <div class="image-container">
+                        <img loading="lazy" src="java.jpg" alt="Infosys Java Certification">
+                    </div>
+                    <div class="info-container">
+                        <h3>Infosys Java Certification</h3>
+                        <p>Certified in Java programming by Infosys.</p>
+                        <a href="java.pdf" class="download-btn" aria-label="Download Infosys Certificate">Download</a>
+                    </div>
+                </div>
+                <div class="card" data-tilt data-aos="zoom-in" data-aos-delay="400">
+                    <div class="image-container">
+                        <img loading="lazy" src="python fsd.jpg" alt="PythonFsd Certification">
+                    </div>
+                    <div class="info-container">
+                        <h3>Python Full Stack Development Certificate</h3>
+                        <p>Completed a comprehensive virtual internship on Python web development.</p>
+                        <a href="python fsd.pdf" class="download-btn" aria-label="Download Python Full Stack Development Certificate">Download</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section" data-aos="fade-up">
+            <h2>Contact Me</h2>
+            
+            <!-- Quick Contact Buttons -->
+            <div class="quick-contact-buttons" style="text-align: center; margin-bottom: 30px;">
+                <button onclick="openWhatsApp()" class="quick-btn whatsapp-btn" style="background: #25D366; color: white; border: none; padding: 15px 30px; margin: 10px; border-radius: 25px; cursor: pointer; font-weight: bold; font-size: 16px; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);">
+                    💬 Chat on WhatsApp
+                </button>
+                <button onclick="sendDirectEmail()" class="quick-btn email-btn" style="background: #EA4335; color: white; border: none; padding: 15px 30px; margin: 10px; border-radius: 25px; cursor: pointer; font-weight: bold; font-size: 16px; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(234, 67, 53, 0.3);">
+                    📧 Send Direct Email
+                </button>
+            </div>
+            
+            <div style="text-align: center; margin: 20px 0; color: #888; font-size: 14px;">
+                — OR use the form below —
+            </div>
+            
+            <form id="contact-form" aria-label="Contact form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required aria-required="true">
+                    <span class="error-message" id="name-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required aria-required="true">
+                    <span class="error-message" id="email-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                    <span class="error-message" id="message-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="contact-method">Contact Method</label>
+                    <select id="contact-method" name="contact-method" required aria-required="true">
+                        <option value="email">Direct Email (Recommended)</option>
+                        <option value="whatsapp">WhatsApp</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn" aria-label="Send message">Send Message</button>
+            </form>
+        </section>
+
+        <footer>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/polina-pranav-manikanta-621921282" aria-label="LinkedIn profile"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/pranavmanikanta" aria-label="GitHub profile"><i class="fab fa-github"></i></a>
+                <a href="https://x.com/pranav_manikant" aria-label="Twitter profile"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p>&copy; 2025 Polina Pranav Manikanta. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+       // Ensure DOM is fully loaded
+document.addEventListener('DOMContentLoaded', () => {
+    console.log('🚀 Portfolio loaded successfully!');
+
+    // Initialize AOS
+    AOS.init({ duration: 1200, once: true });
+
+    // Custom Cursor
+    const cursor = document.querySelector('.custom-cursor');
+    if (cursor) {
+        document.addEventListener('mousemove', (e) => {
+            gsap.to(cursor, {
+                x: e.clientX - 10,
+                y: e.clientY - 10,
+                duration: 0.2,
+                ease: 'power2.out'
+            });
+        });
+        document.querySelectorAll('a, button, .grid-item, .card').forEach(el => {
+            el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+            el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+        });
+    }
+
+    // Three.js Background
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+    const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('three-canvas'), alpha: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    camera.position.z = 5;
+
+    const particles = new THREE.Group();
+    for (let i = 0; i < 100; i++) {
+        const geometry = new THREE.SphereGeometry(0.02, 16, 16);
+        const material = new THREE.MeshBasicMaterial({ color: 0x00bfff });
+        const particle = new THREE.Mesh(geometry, material);
+        particle.position.set(
+            (Math.random() - 0.5) * 10,
+            (Math.random() - 0.5) * 10,
+            (Math.random() - 0.5) * 10
+        );
+        particles.add(particle);
+    }
+    scene.add(particles);
+
+    function animateParticles() {
+        particles.rotation.y += 0.002;
+        renderer.render(scene, camera);
+        requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+    // Typed.js for Sub-Heading
+    new Typed('#typed-text', {
+        strings: [
+            'Full-Stack Web Developer',
+            'Machine Learning Enthusiast',
+            'IEEE Published Researcher',
+            'AI-Driven Innovator'
+        ],
+        typeSpeed: 50,
+        backSpeed: 30,
+        backDelay: 2000,
+        loop: true
+    });
+
+    // GSAP Animations
+    gsap.from(".nav-links li", {
+        duration: 1,
+        opacity: 0,
+        y: -20,
+        stagger: 0.2,
+        ease: "power2.out",
+        delay: 0.5
+    });
+    gsap.from(".main-heading", {
+        duration: 1.5,
+        opacity: 0,
+        y: -50,
+        ease: "power2.out",
+        delay: 0.5
+    });
+    gsap.from(".btn", {
+        duration: 1,
+        opacity: 0,
+        scale: 0.8,
+        ease: "bounce.out",
+        delay: 1.5
+    });
+
+    // Progress Bar Animation
+    const progressBars = document.querySelectorAll('.progress-bar');
+    function animateProgressBars() {
+        progressBars.forEach(bar => {
+            const progress = bar.getAttribute('data-progress');
+            gsap.to(bar.querySelector('.progress-label'), {
+                duration: 1.5,
+                opacity: 1,
+                ease: "power2.out"
+            });
+            gsap.to(bar, {
+                duration: 1.5,
+                width: `${progress}%`,
+                ease: "power2.out",
+                onStart: () => bar.style.opacity = 1
+            });
+        });
+    }
+    gsap.utils.toArray('.progress-bar').forEach(bar => {
+        ScrollTrigger.create({
+            trigger: bar,
+            start: 'top 80%',
+            onEnter: () => animateProgressBars()
+        });
+    });
+
+    // Smooth Scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+
+    // Hamburger Menu
+    document.querySelector('.hamburger').addEventListener('click', () => {
+        document.querySelector('.nav-links').classList.toggle('active');
+        document.querySelector('.hamburger').classList.toggle('active');
+    });
+
+    // Vanilla Tilt for Cards
+    VanillaTilt.init(document.querySelectorAll("[data-tilt]"), {
+        max: 15,
+        speed: 400,
+        glare: true,
+        "max-glare": 0.5
+    });
+
+    // Button Hover Effects
+    document.querySelectorAll('.btn, .project-btn, .download-btn').forEach(button => {
+        button.addEventListener('mouseover', () => {
+            gsap.to(button, { scale: 1.1, duration: 0.3, ease: 'power1.out' });
+        });
+        button.addEventListener('mouseout', () => {
+            gsap.to(button, { scale: 1, duration: 0.3, ease: 'power1.out' });
+        });
+    });
+
+    // Quick button hover effects
+    document.querySelectorAll('.quick-btn').forEach(btn => {
+        btn.addEventListener('mouseover', () => {
+            btn.style.transform = 'scale(1.05) translateY(-2px)';
+            btn.style.boxShadow = '0 8px 25px rgba(0,0,0,0.2)';
+        });
+        btn.addEventListener('mouseout', () => {
+            btn.style.transform = 'scale(1) translateY(0)';
+            btn.style.boxShadow = btn.classList.contains('whatsapp-btn') ? 
+                '0 4px 15px rgba(37, 211, 102, 0.3)' : 
+                '0 4px 15px rgba(234, 67, 53, 0.3)';
+        });
+    });
+
+    console.log('✅ All animations and interactions loaded!');
+});
+
+// ===== CONTACT FUNCTIONALITY =====
+// Initialize EmailJS
+(function() {
+    emailjs.init("YOUR_PUBLIC_KEY"); // Replace with your EmailJS public key
+})();
+
+function getFormData() {
+    const form = document.querySelector('#contact-form');
+    return {
+        name: form.querySelector('#name')?.value || 'Someone',
+        email: form.querySelector('#email')?.value || '',
+        message: form.querySelector('#message')?.value || 'Hi there!'
+    };
+}
+
+function validateForm() {
+    const data = getFormData();
+    const errors = [];
+    
+    if (!data.name.trim()) errors.push('Name is required');
+    if (!data.email.trim()) errors.push('Email is required');
+    if (!data.message.trim()) errors.push('Message is required');
+    if (data.email && !/\S+@\S+\.\S+/.test(data.email)) errors.push('Valid email is required');
+    
+    return errors;
+}
+
+function sendDirectEmail() {
+    console.log('📧 Sending direct email...');
+    
+    const errors = validateForm();
+    if (errors.length > 0) {
+        showMessage('Please fill out the form below first! ⬇️', 'error');
+        return;
+    }
+    
+    const data = getFormData();
+    
+    // Show loading state
+    const emailBtn = document.querySelector('.email-btn');
+    const originalText = emailBtn.innerHTML;
+    emailBtn.innerHTML = '⏳ Sending...';
+    emailBtn.disabled = true;
+    
+    // EmailJS template parameters
+    const templateParams = {
+        from_name: data.name,
+        from_email: data.email,
+        message: data.message,
+        to_name: 'Pranav',
+        to_email: 'pranavmanikantapsnaidu@gmail.com'
+    };
+    
+    // Send email using EmailJS
+    emailjs.send('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', templateParams)
+        .then(function(response) {
+            console.log('✅ Email sent successfully!', response);
+            showMessage('Email sent successfully! 🎉 Pranav will get back to you soon.', 'success');
+            
+            // Clear form
+            document.querySelector('#contact-form').reset();
+            
+        }, function(error) {
+            console.error('❌ Email failed:', error);
+            
+            // Fallback to Gmail
+            console.log('Falling back to Gmail...');
+            const subject = `Portfolio Contact from ${data.name}`;
+            const body = `Hi Pranav,
+
+${data.name} contacted you through your portfolio website.
+
+Email: ${data.email}
+
+Message:
+${data.message}
+
+Best regards,
+${data.name}`;
+            
+            const gmailUrl = `https://mail.google.com/mail/?view=cm&to=pranavmanikantapsnaidu@gmail.com&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            window.open(gmailUrl, '_blank');
+            
+            showMessage('Opened Gmail as backup! Please send manually 📧', 'success');
+        })
+        .finally(function() {
+            // Restore button
+            emailBtn.innerHTML = originalText;
+            emailBtn.disabled = false;
+        });
+}
+
+function openWhatsApp() {
+    console.log('📱 Opening WhatsApp...');
+    
+    const errors = validateForm();
+    if (errors.length > 0) {
+        showMessage('Please fill out the form below first! ⬇️', 'error');
+        return;
+    }
+    
+    const data = getFormData();
+    
+    const text = `Hi Pranav! 👋
+
+I'm ${data.name} and I found your portfolio website.
+
+${data.email ? `My email: ${data.email}` : ''}
+
+Message: ${data.message}`;
+    
+    const url = `https://wa.me/916281625324?text=${encodeURIComponent(text)}`;
+    
+    console.log('WhatsApp URL generated:', url);
+    window.open(url, '_blank');
+    
+    showMessage('WhatsApp opened! Click Send in WhatsApp 📱', 'success');
+}
+
+function showMessage(text, type) {
+    console.log('Showing notification:', text);
+    
+    // Remove existing message
+    const existing = document.querySelector('.status-msg');
+    if (existing) existing.remove();
+    
+    const msg = document.createElement('div');
+    msg.className = 'status-msg';
+    msg.innerHTML = text;
+    msg.style.cssText = `
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: ${type === 'success' ? '#25D366' : '#ff4757'};
+        color: white;
+        padding: 15px 25px;
+        border-radius: 8px;
+        z-index: 10000;
+        font-weight: bold;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        transform: translateX(100%);
+        transition: transform 0.3s ease;
+        max-width: 300px;
+        font-size: 14px;
+    `;
+    
+    document.body.appendChild(msg);
+    
+    // Animate in
+    setTimeout(() => {
+        msg.style.transform = 'translateX(0)';
+    }, 100);
+    
+    // Remove after 5 seconds
+    setTimeout(() => {
+        if (msg.parentNode) {
+            msg.style.transform = 'translateX(100%)';
+            setTimeout(() => {
+                if (msg.parentNode) msg.remove();
+            }, 300);
+        }
+    }, 5000);
+}
+
+// Handle form submission
+document.addEventListener('DOMContentLoaded', () => {
+    const form = document.querySelector('#contact-form');
+    if (form) {
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            console.log('📝 Form submitted');
+            
+            const method = form.querySelector('#contact-method')?.value || 'email';
+            
+            if (method === 'whatsapp') {
+                openWhatsApp();
+            } else {
+                sendDirectEmail();
+            }
+        });
+        
+        console.log('✅ Contact form handlers attached');
+    }
+});
+    </script>
+</body>
+</html>
